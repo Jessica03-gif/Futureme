@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+users.txt
+models/
+*.pkl
+.env
+.ev
+.vscode/
+chatbot.py
